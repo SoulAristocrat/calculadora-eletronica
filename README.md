@@ -20,11 +20,4 @@ O sistema é organizado em 6 módulos independentes acessados por um menu intera
 - Estruturas de controle de fluxo (`do-while`, `switch-case`, `for`)
 - Manipulação de vetores (`int` e `char`) para conversão algorítmica de bases
 
-## Como compilar e executar
 
-Certifique-se de ter um compilador C instalado (como o **GCC**).
-
-1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/SEU-USUARIO/calculadora-eletronica-c.git](https://github.com/SEU-USUARIO/calculadora-eletronica-c.git)
-   cd calculadora-eletronica-c
